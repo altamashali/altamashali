@@ -1,3 +1,5 @@
+# About 
+
 Altamash Ali is a Cornell M.Eng. graduate with professional experience designing and building software for Fortune 100 firms across the banking, financial services, and law publishing industries. His work spans user experience, interface design, application security, and high-performance computing. 
 
 At Gann Law, he works at the intersection of technology and law, developing digital solutions that enhance how legal professionals access and engage with research content, including in-depth analysis and insights. Previously at J.P. Morgan, he developed electronic trading systems for pricing and structuring financial products.
