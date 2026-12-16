@@ -5,5 +5,5 @@ Currently, at <a href="https://www.gannlaw.com/OnlineApp/GannLaw/index.cfm" targ
 Outside of work, he enjoys learning languages, photographing his travels, and pursuing other creative ventures.
 
 - Email: contact@altamashali.com
-- Resume: <a href="https://www.altamashali.com/resume.pdf" target="_blank" rel="noopener noreferrer">altamashali.com/resume.pdf</a>
-- LinkedIn: <a href="https://linkedin.com/in/altamashali" target="_blank" rel="noopener noreferrer">linkedin.com/in/altamashali</a>
+- Resume: <a href="https://www.altamashali.com/resume.pdf" target="_blank">altamashali.com/resume.pdf</a>
+- LinkedIn: <a href="https://linkedin.com/in/altamashali" target="_blank">linkedin.com/in/altamashali</a>
