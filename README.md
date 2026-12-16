@@ -4,4 +4,6 @@ Currently, at Gann Law, he works at the intersection of technology and law, deve
 
 Outside of work, he enjoys learning languages, photographing his travels, and pursuing other creative ventures.
 
-Read more about my experience here: [altamashali.com/resume.pdf](https://www.altamashali.com/resume.pdf)
+- Read more about my experience: [altamashali.com/resume.pdf](https://www.altamashali.com/resume.pdf)
+- Connect with me on LinkedIn: [linkedin.com/in/altamashali](https://linkedin.com/in/altamashali)
+- Connect with me on Cornell Career Network: [career.cornell.edu/people/altamash-ali/](https://career.cornell.edu/people/altamash-ali/)
